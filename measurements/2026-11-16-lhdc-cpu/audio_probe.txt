@@ -1,0 +1,29 @@
+audio-probe start pid=1275 sdk=37 release=17
+audio-probe requested rate=48000 bits=16 channels=2 channel_mask=12 seconds=35 amplitude=0.050000
+audio-probe encoding value=2 name=ENCODING_PCM_16BIT byte_order=little_endian bytes_per_sample=2
+audio-probe waveform silence_ms=1000 tone_ms=4000 tone_hz=440.000 repeat_ms=5000 silence_bytes=192000 tone_bytes=768000
+audio-probe min_buffer bytes=8208 chunk_bytes=3840
+audio-probe attributes usage=1(USAGE_MEDIA) content_type=2(CONTENT_TYPE_MUSIC)
+audio-probe requested_format sample_rate=48000 channel_mask=12 channel_count=2 encoding=2 buffer_bytes=15360
+audio-probe track state=STATE_INITIALIZED play_state=PLAYSTATE_STOPPED
+audio-probe buffer capacity_frames=3840 capacity_bytes=15360
+audio-probe track_format sample_rate=48000 channel_mask=12 channel_count=2 encoding=2
+audio-probe session id=1233
+audio-probe playing play_state=PLAYSTATE_PLAYING
+audio-probe routed_device phase=start available=true id=65 type=8(TYPE_BLUETOOTH_A2DP) sink=true name=OPPO Enco X3
+audio-probe write_progress bytes=960000 frames=240000 seconds=5.000 playbackhead=237568 play_state=3
+audio-probe write_progress bytes=1920000 frames=480000 seconds=10.000 playbackhead=477184 play_state=3
+audio-probe write_progress bytes=2880000 frames=720000 seconds=15.000 playbackhead=716800 play_state=3
+audio-probe write_progress bytes=3840000 frames=960000 seconds=20.000 playbackhead=956416 play_state=3
+audio-probe write_progress bytes=4800000 frames=1200000 seconds=25.000 playbackhead=1198080 play_state=3
+audio-probe write_progress bytes=5760000 frames=1440000 seconds=30.000 playbackhead=1437696 play_state=3
+audio-probe write_progress bytes=6720000 frames=1680000 seconds=35.000 playbackhead=1677312 play_state=3
+audio-probe write_complete bytes=6720000 frames=1680000 playbackhead=1677312
+audio-probe natural_end playbackhead=1680000 total_frames=1680000
+audio-probe routed_device phase=end available=true id=65 type=8(TYPE_BLUETOOTH_A2DP) sink=true name=OPPO Enco X3
+audio-probe summary requested_bytes=6720000 written_bytes=6720000 written_frames=1680000 write_calls=1750 partial_writes=0 zero_writes=0 write_errors=0 total_frames=1680000 playbackhead=1680000
+audio-probe playback_result natural_end=true play_state=3 underruns=1
+audio-probe cleanup pause=ok play_state=2
+audio-probe cleanup flush=ok
+audio-probe cleanup release=ok state=0
+audio-probe RESULT status=ok bits=16 seconds=35 written_frames=1680000

@@ -1,0 +1,51 @@
+{
+  "clock_ticks_per_second": 100,
+  "cpu_cores": 8,
+  "measurement": "Linux proc stat, whole process including threads",
+  "start_unix": 1794832689,
+  "end_unix": 1794832737,
+  "duration_seconds": 48,
+  "groups": {
+    "idle": {
+      "interval_count": 8,
+      "samples": 8,
+      "mean_single_core_percent": 11.5,
+      "median_single_core_percent": 14.5,
+      "min_single_core_percent": 0.0,
+      "max_single_core_percent": 21.0,
+      "combined_mean_core_equivalents": 0.115,
+      "combined_mean_of_8_core_percent": 1.44,
+      "processes_mean_single_core_percent": {
+        "audioserver": 1.62,
+        "audiohalservice.qti": 2.38,
+        "com.android.bluetooth": 7.5
+      },
+      "whole_soc_busy_mean_percent": 7.32
+    },
+    "playback": {
+      "interval_count": 34,
+      "samples": 34,
+      "mean_single_core_percent": 14.9,
+      "median_single_core_percent": 20.0,
+      "min_single_core_percent": 0.0,
+      "max_single_core_percent": 25.0,
+      "combined_mean_core_equivalents": 0.149,
+      "combined_mean_of_8_core_percent": 1.86,
+      "processes_mean_single_core_percent": {
+        "audioserver": 1.71,
+        "audiohalservice.qti": 2.47,
+        "com.android.bluetooth": 10.72
+      },
+      "whole_soc_busy_mean_percent": 8.33
+    }
+  },
+  "extra_during_playback_single_core_percent": 3.4,
+  "extra_during_playback_core_equivalents": 0.034,
+  "extra_during_playback_of_8_core_percent": 0.43,
+  "limits": [
+    "one process-level LHDC V5 run, not a listening or power test",
+    "not an AAC A/B test; no background-load isolation",
+    "PID restarts and counter resets are excluded, not imputed",
+    "percentages count CPU time, not energy or wattage"
+  ]
+}
